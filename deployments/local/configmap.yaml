@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: eic-config
+  namespace: eic-project-demo
+data:
+  APP_ENV: "local"
+  LOG_LEVEL: "debug"
+  DB_HOST: "postgres"
+  DB_PORT: "5432"
+  DB_NAME: "eic_project_demo"
+  DB_USER: "eic_user"
+  DB_PASSWORD: "eic_password"
+  DB_SSL_MODE: "disable"
+  NATS_URL: "nats://nats:4222"
+  REDIS_HOST: "redis"
+  REDIS_PORT: "6379"
+  PROMETHEUS_ENABLED: "true"
+  JAEGER_ENDPOINT: "http://jaeger:14268/api/traces"
